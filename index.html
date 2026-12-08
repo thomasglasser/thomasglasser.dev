@@ -1,155 +1,137 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <title>Thomas Glasser Portfolio</title>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-        <link rel="stylesheet"  href="styles.css">
-    </head>
-    <body>
-        <header>
-            <nav class="navbar navbar-expand-lg fixed-top">
-                <div class="container">
-                    <a class="navbar-brand monocraft" href="#">Thomas Glasser</a>
-                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
-                        <span class="navbar-toggler-icon"></span>
-                    </button>
-                    <div id="nav" class="collapse navbar-collapse justify-content-end">
-                        <ul class="navbar-nav">
-                            <li class="nav-item">
-                                <a class="nav-link monocraft" href="#about">About</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link monocraft" href="#projects">Projects</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link monocraft" href="#experience">Experience</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link monocraft" href="#skills">Skills</a>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </nav>
-        </header>
-        <section id="hero" class="hero">
-            <div class="container">
-                <img src="headshot.jpg" alt="Portrait of Thomas Glasser">
-                <h2 class="monocraft">Hello, my name is Thomas Glasser.</h2>
-                <p class="lead">I am a Digital Arts and Sciences Student at the University of Florida</p>
-                <div class="social-links">
-                    <a href="mailto:thomas@thomasglasser.dev" class="bi bi-envelope"></a> •
-                    <a href="https://github.com/thomasglasser" class="bi bi-github"></a> •
-                    <a href="https://linkedin.com/in/thomasglasser" class="bi bi-linkedin"></a>
-                </div>
-            </div>
-        </section>
-        <section id="about">
-            <div class="container section-content">
-                <h1 class="section-title">About Me</h1>
-                <div class="card-dark">
-                    <p>
-                        Hi! My name is Thomas Glasser,
-                        and I am a Digital Arts and Science major and Computer and Information Science and Engineering Minor at the University of Florida's Digital Worlds Institute.
-                        I am very interested in game development and I make Minecraft mods!
-                    </p>
-                </div>
-            </div>
-        </section>
-        <section id="projects">
-            <div class="container section-content">
-                <h2 class="section-title">Projects</h2>
-                <div class="card-dark">
-                    <h5>Mineraculous | Java</h5>
-                    <h6 class="fst-italic">Unreleased</h6>
-                    <div class="container">
-                        <p>
-                            <a href="https://github.com/thomasglasser/Mineraculous" class="bi bi-github"> Source</a> •
-                            <a href="https://mineraculous.wiki.thomasglasser.dev/" class="bi bi-book"> Wiki</a>
-                        </p>
-                    </div>
-                    <p>Led an Agile team of 3 developers and 6 designers to implement elements of the Miraculous television show into modern Minecraft using the NeoForge modification API</p>
-                    <p>Managed version control and code reviews for the team using Git and GitHub</p>
-                    <p>Implemented a data-driven architecture using JSON serialization, allowing users to define custom magic jewels, powers, and visual customization without modifying the source code</p>
-                    <p>Focused on building clean, efficient, and customizable features and APIs with high quality visuals in the game’s style</p>
-                    <p>Maintained an active community Discord and addressed user feedback to ensure stability across multiple Minecraft version updates</p>
-                </div>
-                <div class="card-dark">
-                    <h5>Sherds API | Java</h5>
-                    <div class="container">
-                        <p>
-                            <a href="https://github.com/thomasglasser/Sherds-API" class="bi bi-github"> Source</a> •
-                            <a href="https://modrinth.com/mod/sherdsapi" class="bi bi-download"> Download</a> •
-                            <a href="https://github.com/thomasglasser/Sherds-API/wiki" class="bi bi-book"> Wiki</a>
-                        </p>
-                    </div>
-                    <p>Over 2.07 million downloads
-                    <p>Developed a popular Minecraft API for adding new Pottery Sherd variants to modern Minecraft with only a texture file</p>
-                    <p>Authored comprehensive technical documentation to assist other developers in integrating the API</p>
-                    <p>Engineered cross-platform compatibility layers to support both NeoForge and Fabric loaders simultaneously, maximizing user reach and adoption</p>
-                </div>
-            </div>
-        </section>
-        <section id="experience">
-            <div class="container section-content">
-                <h2 class="section-title">Experience</h2>
-                <div class="card-dark">
-                    <h5>University of Florida</h5>
-                    <h6 class="fst-italic">Student Transition and Retention (STAR) Mentor</h6>
-                    <p>May 2025 – Present</p>
-                    <br>
-                    <p>Worked in a team of 6 full-time and 2 part-time mentors for 28 incoming freshman students</p>
-                    <p>Enhanced study techniques, time management, goal setting, exam preparation, and other competencies that are proven to boost classroom success</p>
-                    <p>Guided students in pursuing opportunities like studying abroad, pursuing internships, engaging in research, organizational leadership, and preparing for post-college careers</p>
-                    <p>Supported students in adapting to UF life, fostering personal development, emotional intelligence, interpersonal skills, self-efficacy, confidence, and overall well-being</p>
-                </div>
-                <div class="card-dark">
-                    <h5>Freelance Gameplay Developer</h5>
-                    <p>March 2022 – August 2024</p>
-                    <br>
-                    <p>Programmed Minecraft game modifications based on abstract concepts and designs</p>
-                    <p>Translated client concepts into detailed technical specifications to ensure final deliverables matched user expectations and project scope</p>
-                    <p>Performed bug testing and feature adjustments based on client feedback</p>
-                    <p>5-star rating with 18 reviews</p>
-                </div>
-                <div class="card-dark">
-                    <h5>Whataburger</h5>
-                    <h6 class="fst-italic">Team Member</h6>
-                    <p>November 2022 – May 2024</p>
-                    <br>
-                    <p>Communicated and resolved issues with customers and coworkers</p>
-                    <p>Maintained high-efficiency service standards during peak business hours</p>
-                </div>
-            </div>
-        </section>
-        <section id="skills">
-            <div class="container section-content">
-                <h2 class="section-title">Technical Skills</h2>
-                <div class="card-dark">
-                    <ul>
-                        <li><strong>Languages:</strong> Java, Python, C++, TypeScript, JavaScript, HTML/CSS, SQL</li>
-                        <li><strong>Game Development Tools:</strong> Unity, Unreal Engine, NeoForge API, Fabric API</li>
-                        <li><strong>Developer Tools:</strong> Git, GitHub, IntelliJ IDEA, CLion, PyCharm, WebStorm</li>
-                        <li><strong>Creative Tools:</strong> Blockbench, Figma, Aseprite</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Thomas Glasser | Portfolio</title>
+    <meta id="meta-description" name="description" content="Portfolio of Thomas Glasser.">
+    <link id="site-favicon" rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="panorama-layer" class="panorama-layer" aria-hidden="true"></div>
+<div class="panorama-vignette" aria-hidden="true"></div>
 
-            <footer>
-                <div class="container">
-                    <p>
-                        &copy; 2026 Thomas Glasser •
-                        <a href="mailto:thomas@thomasglasser.dev" class="bi bi-envelope"> Email</a> •
-                        <a href="https://github.com/thomasglasser" class="bi bi-github"> GitHub</a> •
-                        <a href="https://linkedin.com/in/thomasglasser" class="bi bi-linkedin"> LinkedIn</a>
-                    </p>
-                </div>
-            </footer>
+<nav id="sticky-nav" class="sticky-nav" aria-label="Section navigation">
+    <div class="nav-inner">
+        <a id="nav-brand" href="#top" class="nav-brand monocraft"></a>
+        <div class="nav-links">
+            <a href="#experience" class="mc-btn mc-btn-sm">Experience</a>
+            <a href="#education" class="mc-btn mc-btn-sm">Education</a>
+            <a href="#projects" class="mc-btn mc-btn-sm mc-btn-featured">Projects</a>
+            <a href="#about" class="mc-btn mc-btn-sm">About</a>
+        </div>
+    </div>
+</nav>
 
-            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    </body>
+<header id="top" class="title-screen">
+    <div class="title-content">
+        <div class="logo-lockup">
+            <h1 id="site-title" class="mc-logo monocraft"></h1>
+            <div id="site-subtitle" class="mc-edition monocraft"></div>
+            <button id="splash-text" class="splash-text monocraft" type="button" title="Click for another splash"></button>
+        </div>
+
+        <div class="menu-stack" role="navigation" aria-label="Main menu">
+            <a href="#experience" class="mc-btn mc-btn-full">Experience</a>
+            <a href="#education" class="mc-btn mc-btn-full">Education</a>
+            <a href="#projects" class="mc-btn mc-btn-full mc-btn-featured">Projects</a>
+
+            <div class="menu-bottom-row">
+                <a id="hero-github" href="#" target="_blank" rel="noopener" class="mc-btn mc-btn-icon" aria-label="GitHub" title="GitHub">
+                    <svg viewBox="0 0 16 16" class="social-svg" aria-hidden="true">
+                        <path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                    </svg>
+                </a>
+                <a href="#about" class="mc-btn mc-btn-half">About &amp; Skills</a>
+                <a href="#contact" class="mc-btn mc-btn-half">Contact</a>
+                <a id="hero-linkedin" href="#" target="_blank" rel="noopener" class="mc-btn mc-btn-icon" aria-label="LinkedIn" title="LinkedIn">
+                    <svg viewBox="0 0 16 16" class="social-svg" aria-hidden="true">
+                        <path fill="currentColor" d="M2 2h3v3H2V2zm0 4h3v8H2V6zm5 0h3v1h1V6h2v1h1v7h-3V9h-1v5H7V6z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div id="corner-left" class="title-corner-left monocraft"></div>
+    <div id="corner-right" class="title-corner-right monocraft"></div>
+</header>
+
+<main>
+    <section id="experience" class="mc-section">
+        <div class="section-header">
+            <h2 id="experience-heading" class="monocraft"></h2>
+            <p id="experience-hint" class="section-hint"></p>
+        </div>
+        <div id="experience-list" class="mc-list-frame"></div>
+    </section>
+
+    <section id="education" class="mc-section">
+        <div class="section-header">
+            <h2 id="education-heading" class="monocraft"></h2>
+            <p id="education-hint" class="section-hint"></p>
+        </div>
+        <div id="education-list" class="mc-list-frame"></div>
+    </section>
+
+    <section id="projects" class="mc-section">
+        <div class="section-header">
+            <h2 id="projects-heading" class="monocraft"></h2>
+            <p id="projects-hint" class="section-hint"></p>
+        </div>
+        <div id="projects-list" class="mc-list-frame"></div>
+    </section>
+
+    <section id="about" class="mc-section">
+        <div class="section-header">
+            <h2 id="about-heading" class="monocraft"></h2>
+        </div>
+        <div class="mc-list-frame about-panel">
+            <div class="about-grid">
+                <div class="avatar-frame">
+                    <img id="about-headshot" src="" alt="">
+                </div>
+                <div class="about-copy">
+                    <h3 id="about-name" class="monocraft"></h3>
+                    <p id="about-bio"></p>
+                </div>
+            </div>
+            <div id="skills-grid" class="skills-grid"></div>
+        </div>
+    </section>
+</main>
+
+<footer id="contact" class="mc-footer">
+    <div class="footer-inner">
+        <h2 id="contact-heading" class="monocraft"></h2>
+        <p id="contact-sub" class="footer-sub"></p>
+        <div id="contact-actions" class="footer-actions"></div>
+        <p id="footer-meta" class="footer-meta monocraft"></p>
+    </div>
+</footer>
+
+<div id="detail-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-window">
+        <div class="modal-topbar">
+            <div class="modal-title-group">
+                <div id="modal-icon" class="entry-icon entry-icon-sm"></div>
+                <div class="modal-heading">
+                    <div class="modal-title-row">
+                        <h3 id="modal-title" class="monocraft"></h3>
+                        <span id="modal-highlight" class="entry-highlight" hidden></span>
+                    </div>
+                    <div id="modal-subtitle" class="modal-subtitle monocraft"></div>
+                </div>
+            </div>
+            <button id="modal-close" class="mc-btn mc-btn-close" type="button" aria-label="Close modal">X</button>
+        </div>
+        <div id="modal-body" class="modal-body"></div>
+        <div id="modal-footer" class="modal-footer"></div>
+    </div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
 </html>
