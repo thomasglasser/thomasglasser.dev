@@ -61,10 +61,19 @@ body.modal-open {
 .panorama-layer {
     position: fixed;
     inset: 0;
-    z-index: -2;
+    z-index: 0;
     pointer-events: none;
     overflow: hidden;
     background: #141222;
+}
+
+.panorama-vignette {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background:
+            radial-gradient(circle at center, rgba(16, 12, 26, 0.14) 0%, rgba(12, 10, 20, 0.58) 100%);
 }
 
 .pano-canvas {
@@ -73,6 +82,7 @@ body.modal-open {
     width: 100%;
     height: 100%;
     display: block;
+    filter: contrast(1.01);
 }
 
 .pano-wide-track {
@@ -99,15 +109,6 @@ body.modal-open {
     to {
         transform: translate3d(-50%, 0, 0);
     }
-}
-
-.panorama-vignette {
-    position: fixed;
-    inset: 0;
-    z-index: -1;
-    pointer-events: none;
-    background:
-            radial-gradient(circle at center, rgba(16, 12, 26, 0.14) 0%, rgba(12, 10, 20, 0.58) 100%);
 }
 
 .sticky-nav {
@@ -158,6 +159,7 @@ body.modal-open {
     align-items: center;
     justify-content: center;
     padding: 48px 20px 64px;
+    z-index: 2;
 }
 
 .title-content {
@@ -401,6 +403,8 @@ main {
     max-width: 980px;
     margin: 0 auto;
     padding: 24px 20px 84px;
+    position: relative;
+    z-index: 2;
 }
 
 .mc-section {
@@ -724,6 +728,8 @@ main {
     background: rgba(14, 12, 22, 0.86);
     padding: 48px 20px;
     text-align: center;
+    position: relative;
+    z-index: 2;
 }
 
 .footer-inner {

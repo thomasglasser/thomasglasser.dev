@@ -74,7 +74,11 @@ function initWebGLPanorama(container, urls) {
     canvas.className = "pano-canvas";
     container.appendChild(canvas);
 
-    const gl = canvas.getContext("webgl", { alpha: false, antialias: false });
+    const gl = canvas.getContext("webgl", {
+        alpha: true,
+        antialias: false,
+        preserveDrawingBuffer: true
+    });
     if (!gl)
         return;
 
@@ -115,7 +119,7 @@ function initWebGLPanorama(container, urls) {
                 -ray.x * sy + ray.z * cy
             );
 
-            gl_FragColor = textureCube(u_skybox, ray);
+            gl_FragColor = vec4(textureCube(u_skybox, ray).rgb, 1.0);
         }
     `;
 
